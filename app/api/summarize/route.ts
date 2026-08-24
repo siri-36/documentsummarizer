@@ -1,3 +1,5 @@
+export const maxDuration = 60; 
+export const dynamic = 'force-dynamic';
 import { NextRequest, NextResponse } from "next/server";
 import { createWorker } from "tesseract.js";
 import { GoogleGenAI } from "@google/genai";
